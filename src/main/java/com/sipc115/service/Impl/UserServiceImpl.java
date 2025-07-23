@@ -29,6 +29,7 @@ public class UserServiceImpl implements UserService {
         return userMapper.rank();
     }
 
+    //
     @Override
     public Result register(User user) {
         log.info("注册用户:{}",user);
