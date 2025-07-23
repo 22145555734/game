@@ -21,6 +21,7 @@ public class UserServiceImpl implements UserService {
         return userMapper.list();
     }
 
+    //
     @Override
     public List<User> rank() {
         List<User> testLei= userMapper.rank();
