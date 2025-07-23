@@ -26,7 +26,7 @@ public class User {
     private Integer iot;
     private Integer game;
 
-    public Integer totalBadges;
+    public Integer totalBadges;//这个是表没有的字段， 用于统计徽章总数
 
 
 }

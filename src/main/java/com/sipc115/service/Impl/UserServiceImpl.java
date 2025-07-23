@@ -21,7 +21,7 @@ public class UserServiceImpl implements UserService {
         return userMapper.list();
     }
 
-    //
+    //排名
     @Override
     public List<User> rank() {
         List<User> testLei= userMapper.rank();
@@ -29,7 +29,7 @@ public class UserServiceImpl implements UserService {
         return userMapper.rank();
     }
 
-    //
+    //注册
     @Override
     public Result register(User user) {
         log.info("注册用户:{}",user);
@@ -37,6 +37,7 @@ public class UserServiceImpl implements UserService {
          return Result.success("注册成功");
     }
 
+    //根据学号查用户
     @Override
     public User findByStudentId(String studentId) {
         return userMapper.findByStudentId(studentId);

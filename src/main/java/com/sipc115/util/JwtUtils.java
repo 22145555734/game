@@ -9,8 +9,9 @@ import java.util.Map;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
+//jwt工具类
 public class JwtUtils {
-    // 保持硬编码的密钥，注意这种方式存在安全风险
+
     private static final String SIGN_KEY = "YinnnH";
 
 

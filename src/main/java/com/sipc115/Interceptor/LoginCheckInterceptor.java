@@ -32,9 +32,7 @@ public class LoginCheckInterceptor implements HandlerInterceptor {
             String notLogin = JSON.toJSONString(error);
             resp.getWriter().write(notLogin);
             return false;
-
         }
-
 
         //4.解析token如果解析失败则返回未登录
         try {
