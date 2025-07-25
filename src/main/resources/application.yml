@@ -25,7 +25,7 @@ mybatis:
     map-underscore-to-camel-case: true
 
 mybatis-plus:
-  type-aliases-package: com.YinnnH.pojo # 别名扫描包
+  type-aliases-package: com.sipc115.vo, com.sipc115.entity # 别名扫描包
 
 aliyun:
   oss:

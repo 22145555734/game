@@ -1,9 +1,8 @@
 package com.sipc115.service;
 
-import com.sipc115.pojo.Result;
-import com.sipc115.pojo.User;
+import com.sipc115.vo.Result;
+import com.sipc115.entity.User;
 
-import java.time.LocalDateTime;
 import java.util.List;
 
 

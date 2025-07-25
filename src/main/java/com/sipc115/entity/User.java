@@ -1,5 +1,6 @@
-package com.sipc115.pojo;
+package com.sipc115.entity;
 
+import com.baomidou.mybatisplus.annotation.TableName;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -10,6 +11,7 @@ import java.time.LocalDateTime;
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
+@TableName("users")
 public class User {
     private Integer id;
 
@@ -26,7 +28,6 @@ public class User {
     private Integer iot;
     private Integer game;
 
-    public Integer totalBadges;//这个是表没有的字段， 用于统计徽章总数
 
 
 }

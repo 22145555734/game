@@ -1,4 +1,4 @@
-package com.sipc115.pojo;
+package com.sipc115.vo;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
