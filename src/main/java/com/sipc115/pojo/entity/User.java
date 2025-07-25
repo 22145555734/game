@@ -1,4 +1,4 @@
-package com.sipc115.entity;
+package com.sipc115.pojo.entity;
 
 import com.baomidou.mybatisplus.annotation.TableName;
 import lombok.AllArgsConstructor;

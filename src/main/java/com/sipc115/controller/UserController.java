@@ -1,7 +1,7 @@
 package com.sipc115.controller;
 
 import com.sipc115.util.JwtUtils;
-import com.sipc115.vo.Result;
+import com.sipc115.pojo.vo.Result;
 import com.sipc115.service.UserService;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -9,10 +9,9 @@ import org.springframework.web.bind.annotation.*;
 
 import java.time.LocalDateTime;
 import java.util.HashMap;
-import java.util.List;
 import java.util.Map;
 
-import com.sipc115.entity.User;
+import com.sipc115.pojo.entity.User;
 @Slf4j
 @RestController
 public class UserController {

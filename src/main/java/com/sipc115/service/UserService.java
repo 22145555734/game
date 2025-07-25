@@ -1,7 +1,7 @@
 package com.sipc115.service;
 
-import com.sipc115.vo.Result;
-import com.sipc115.entity.User;
+import com.sipc115.pojo.vo.Result;
+import com.sipc115.pojo.entity.User;
 
 import java.util.List;
 
