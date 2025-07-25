@@ -4,6 +4,7 @@ import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;
 import com.sipc115.mapper.UserMapper;
 import com.sipc115.pojo.vo.Result;
 import com.sipc115.pojo.entity.User;
+import com.sipc115.pojo.vo.UserRank;
 import com.sipc115.service.UserService;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
