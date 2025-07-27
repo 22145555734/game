@@ -28,7 +28,7 @@ public class BadgeController {
             badgeMap = badgeService.getAllBadgeState(studentId);
         } catch (Exception e) {
             //捕获SQL执行异常
-            return Result.error("查询失败：" + e.getMessage());
+            return Result.error("查询失败:" + e.getMessage());
         }
         if(badgeMap == null || badgeMap.isEmpty()) {
             return Result.error("未查询到该学生的徽章状态");

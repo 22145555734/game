@@ -6,3 +6,4 @@ public interface BadgeService {
     Integer updateBadgeState(String studentId, String field);
     Map<String, Integer> getAllBadgeState(String studentId);
 }
+
