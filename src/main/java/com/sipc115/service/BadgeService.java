@@ -1,9 +1,10 @@
 package com.sipc115.service;
 
-import java.util.Map;
+import com.sipc115.pojo.vo.Result;
+
 
 public interface BadgeService {
-    Integer updateBadgeState(String studentId, String field);
-    Map<String, Integer> getAllBadgeState(String studentId);
+    Result updateBadgeState(String field);
+    Result getAllBadgeState();
 }
 
