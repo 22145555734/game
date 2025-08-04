@@ -4,7 +4,7 @@ spring:
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
     url: jdbc:mysql://192.168.115.23:3308/25welgame
-    username: 25welgame@%
+    username: 25welgame
     password: SIPC@25welgame
   servlet:
     multipart:
