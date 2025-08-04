@@ -20,16 +20,13 @@ public class User {
     private String studentId;
 
     private LocalDateTime updateTime;
-    private Integer forntend;
+    private Integer frontend;
     private Integer backend;
     private Integer product;
     private Integer security;
     private Integer algorithm;
     private Integer iot;
     private Integer game;
-
-    //
-    public Integer totalBadges;//这个是表没有的字段， 用于统计徽章总数
 
 
 }

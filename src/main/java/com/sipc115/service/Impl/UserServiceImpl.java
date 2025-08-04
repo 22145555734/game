@@ -46,7 +46,7 @@ public class UserServiceImpl implements UserService {
     @Override
     public Result register(User user) {
         log.info("注册用户:{}",user);
-        user.setForntend(0);
+        user.setFrontend(0);
         user.setBackend(0);
         user.setProduct(0);
         user.setSecurity(0);
