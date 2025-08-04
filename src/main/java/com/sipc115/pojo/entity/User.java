@@ -20,7 +20,7 @@ public class User {
     private String studentId;
 
     private LocalDateTime updateTime;
-    private Integer forntend;
+    private Integer frontend;
     private Integer backend;
     private Integer product;
     private Integer security;
