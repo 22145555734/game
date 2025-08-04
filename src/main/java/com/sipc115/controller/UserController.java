@@ -13,6 +13,7 @@ import java.util.Map;
 
 import com.sipc115.pojo.entity.User;
 @Slf4j
+@CrossOrigin(origins = "*")
 @RestController
 public class UserController {
 
