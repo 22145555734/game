@@ -5,7 +5,7 @@ create table users
     name        varchar(50) not null,
     student_id  varchar(8)  not null,
     update_time datetime    null,
-    forntend    int         not null,
+    frontend    int         not null,
     backend     int         not null,
     product     int         not null,
     security    int         not null,
